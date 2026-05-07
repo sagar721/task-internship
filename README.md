@@ -55,3 +55,4 @@ npm run test
 
 How does a free tool make money? Read [ECONOMICS.md](./ECONOMICS.md) and [GTM.md](./GTM.md) to see how SpendLens acts as a high-intent lead generation engine for B2B procurement platforms.
 # task-internship
+# task-internship
